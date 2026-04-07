@@ -1,0 +1,24 @@
+/* style.css - for your entire website */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('bg.jpg'); /* your image */
+    background-size: cover;          /* cover whole page */
+    background-repeat: no-repeat;    /* no tiling */
+    background-position: center;     /* center image */
+    color: white;                    /* text color */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Optional: dark overlay so text is readable */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4); /* adjust opacity */
+    z-index: -1;
+}
